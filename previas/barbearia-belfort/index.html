@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Barbearia Belfort · Barbearia na Cidade Nova</title><meta name="description" content="Barbearia na Cidade Nova em Manaus. Oferece corte de cabelo, barba, atendimento agendado e estrutura com acessibilidade.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root { --marca: #e5c158; --marca-2: #B8860B; --sobre: #ffffff; }
+:root { --tinta: #101214; --tinta-2: #1a1d21; --texto: #24282e; --mut: #626973; --linha: #e4e4df; --claro: #f4f3ee; --raio: 22px; }
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', system-ui, sans-serif; color: var(--texto); background: #fff; -webkit-font-smoothing: antialiased; line-height: 1.6; }
+a { color: inherit; text-decoration: none; } img { display: block; max-width: 100%; } ul { list-style: none; padding: 0; }
+h1, h2, h3 { font-family: 'Bricolage Grotesque', 'Inter', sans-serif; color: var(--tinta); letter-spacing: -.03em; font-weight: 700; line-height: 1.04; }
+h1 { font-size: clamp(42px, 5.8vw, 76px); } h2 { font-size: clamp(32px, 4vw, 52px); } h3 { font-size: 23px; line-height: 1.15; letter-spacing: -.02em; }
+.wrap { width: min(1180px, 100% - 40px); margin: 0 auto; }
+.ic { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 16px 26px; border-radius: 12px; font-weight: 600; font-size: 15px; transition: transform .2s, background .2s; }
+.btn:hover { transform: translateY(-2px); }
+.btn-marca { background: var(--marca-2); color: var(--sobre); }
+.btn-linha { border: 1.5px solid var(--linha); color: var(--tinta); background: #fff; }
+.btn-claro { background: #fff; color: var(--tinta); }
+.kicker { display: block; font-size: 13px; font-weight: 600; color: var(--marca-2); margin-bottom: 14px; }
+.lead { font-size: 18px; color: var(--mut); max-width: 640px; }
+section { padding: 104px 0; }
+.estrelas { color: #f2a81d; letter-spacing: 2px; }
+.cab { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: end; margin-bottom: 52px; } .cab .lead { justify-self: end; }
+/* topo */
+.topo { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.92); backdrop-filter: blur(14px); border-bottom: 1px solid var(--linha); }
+.topo .wrap { display: flex; align-items: center; gap: 18px; height: 78px; }
+.marca { display: flex; align-items: center; gap: 12px; } .selo { width: 42px; height: 42px; border-radius: 11px; background: var(--marca-2); color: var(--sobre); display: grid; place-items: center; font: 700 20px 'Bricolage Grotesque', sans-serif; }
+.marca b { display: block; font-size: 16px; line-height: 1.15; color: var(--tinta); } .marca small { font-size: 12px; color: var(--mut); }
+.topo nav { margin-left: auto; display: flex; gap: 28px; font-size: 14px; font-weight: 500; color: var(--mut); } .topo nav a:hover, .topo nav a.on { color: var(--tinta); }
+.topo .btn { padding: 11px 18px; font-size: 14px; }
+/* início */
+.hero { padding: 56px 0 72px; background: var(--claro); }
+.hero .wrap { display: grid; grid-template-columns: 1.08fr .92fr; gap: 56px; align-items: center; }
+.nota { display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; border-radius: 10px; background: #fff; border: 1px solid var(--linha); font-size: 14px; color: var(--tinta); }
+.hero h1 { margin: 24px 0 20px; } .hero h1 span { color: var(--marca-2); }
+.hero .sub { font-size: 19px; color: var(--mut); max-width: 560px; }
+.acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.quadro { position: relative; } .quadro .foto { aspect-ratio: 5/5.4; border-radius: 26px; background: center/cover no-repeat var(--marca-2); }
+.quadro .sem-foto { display: grid; place-items: center; color: var(--sobre); font: 700 170px 'Bricolage Grotesque', sans-serif; background: linear-gradient(150deg, var(--marca), var(--marca-2)); }
+.flut { position: absolute; background: #fff; border-radius: 16px; padding: 14px 18px; box-shadow: 0 22px 50px -22px rgba(16,18,20,.5); font-size: 13px; color: var(--mut); } .flut b { display: block; font: 700 24px 'Bricolage Grotesque', sans-serif; color: var(--tinta); }
+.flut.a { left: -24px; bottom: 40px; } .flut.b { right: -14px; top: 34px; }
+.numeros { background: var(--tinta); padding: 44px 0; } .numeros .wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 26px; }
+.numeros strong { display: block; font: 700 44px/1.05 'Bricolage Grotesque', sans-serif; letter-spacing: -.03em; color: #fff; } .numeros span { font-size: 14px; color: rgba(255,255,255,.6); }
+.bento { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
+.sv { grid-column: span 2; border: 1px solid var(--linha); border-radius: var(--raio); padding: 30px; display: flex; flex-direction: column; min-height: 270px; transition: border-color .2s, transform .2s; background: #fff; }
+.sv:hover { transform: translateY(-3px); border-color: var(--marca-2); }
+.sv.g { grid-column: span 4; background: var(--marca-2); border-color: var(--marca-2); color: var(--sobre); } .sv.g h3, .sv.g p, .sv.g .ver { color: inherit; } .sv.g p { opacity: .85; } .sv.g h3 { font-size: 36px; }
+.sv.m { grid-column: span 3; } .sv.l { grid-column: span 6; min-height: 0; } .sv.l .bola { margin-bottom: 0; }
+.sv .bola { width: 48px; height: 48px; border-radius: 13px; display: grid; place-items: center; background: var(--claro); color: var(--marca-2); margin-bottom: auto; } .sv.g .bola { background: rgba(255,255,255,.16); color: inherit; }
+.sv h3 { margin: 28px 0 8px; } .sv p { color: var(--mut); font-size: 15px; } .ver { margin-top: 16px; font-size: 14px; font-weight: 600; color: var(--marca-2); }
+.sobre-b { background: var(--claro); } .sobre-b .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
+.citacao { background: var(--tinta); color: #fff; border-radius: 26px; padding: 44px; } .citacao p { font: 500 28px/1.25 'Bricolage Grotesque', sans-serif; letter-spacing: -.02em; } .citacao small { display: block; margin-top: 22px; color: rgba(255,255,255,.6); font-size: 14px; }
+.destaques { display: grid; gap: 12px; margin-top: 26px; } .destaques li { display: flex; gap: 12px; align-items: center; font-weight: 500; color: var(--tinta); } .destaques .ic { color: var(--marca-2); }
+.galeria { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 14px; } .galeria img { width: 100%; height: 300px; object-fit: cover; border-radius: 18px; } .galeria img:first-child { grid-row: span 2; height: 614px; }
+.aval-grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.aval { border: 1px solid var(--linha); background: #fff; border-radius: var(--raio); padding: 28px; display: flex; flex-direction: column; gap: 16px; } .aval p { font-size: 16px; color: var(--texto); }
+.autor { display: flex; align-items: center; gap: 12px; margin-top: auto; } .autor .av { width: 40px; height: 40px; border-radius: 50%; background: var(--claro); color: var(--marca-2); display: grid; place-items: center; font-weight: 700; } .autor b { display: block; font-size: 14px; color: var(--tinta); } .autor small { color: var(--mut); font-size: 12px; }
+.media { display: flex; align-items: center; gap: 16px; justify-self: end; } .media strong { font: 700 68px/1 'Bricolage Grotesque', sans-serif; color: var(--tinta); letter-spacing: -.04em; } .media small { display: block; color: var(--mut); font-size: 14px; }
+.linha-passos { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 30px; counter-reset: p; border-top: 2px solid var(--marca-2); }
+.passo { position: relative; padding-top: 30px; } .passo::before { counter-increment: p; content: counter(p); position: absolute; top: -17px; left: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--marca-2); color: var(--sobre); display: grid; place-items: center; font-weight: 700; font-size: 14px; } .passo p { color: var(--mut); font-size: 15px; margin-top: 8px; }
+.duvidas { display: grid; gap: 10px; } .duvidas details { border: 1px solid var(--linha); border-radius: 14px; padding: 20px 24px; background: #fff; } .duvidas summary { cursor: pointer; font-weight: 600; color: var(--tinta); } .duvidas p { margin-top: 10px; color: var(--mut); }
+.duas { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+.contato-g { display: grid; grid-template-columns: 1fr 1.1fr; gap: 20px; }
+.info { border: 1px solid var(--linha); border-radius: var(--raio); padding: 32px; display: grid; gap: 24px; align-content: start; background: #fff; } .info h4 { display: flex; gap: 10px; align-items: center; font-size: 13px; font-weight: 600; color: var(--mut); margin-bottom: 8px; } .info h4 .ic { width: 18px; height: 18px; color: var(--marca-2); } .info p, .info .forte { font-weight: 600; color: var(--tinta); }
+.horas { display: grid; gap: 6px; } .horas li { display: flex; justify-content: space-between; font-size: 15px; border-bottom: 1px solid var(--linha); padding-bottom: 6px; } .horas span { color: var(--mut); } .horas b { color: var(--tinta); font-weight: 600; }
+.mapa { position: relative; min-height: 420px; border-radius: var(--raio); overflow: hidden; display: grid; place-items: center; text-align: center; padding: 30px; background-color: var(--tinta); background-image: linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px); background-size: 46px 46px; color: #fff; }
+.mapa .pino { width: 64px; height: 64px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--marca); display: grid; place-items: center; margin: 0 auto 26px; } .mapa .pino i { width: 22px; height: 22px; border-radius: 50%; background: #fff; display: block; } .mapa p { max-width: 380px; margin: 0 auto 20px; color: rgba(255,255,255,.85); }
+.final { padding: 0 0 104px; } .faixa { border-radius: 28px; padding: clamp(40px, 6vw, 76px); background: var(--marca-2); color: var(--sobre); display: flex; justify-content: space-between; align-items: center; gap: 30px; flex-wrap: wrap; } .faixa h2 { color: inherit; margin-bottom: 8px; } .faixa p { opacity: .85; font-size: 18px; }
+footer { background: var(--tinta); color: rgba(255,255,255,.6); font-size: 14px; padding: 64px 0 28px; } footer .col { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 40px; padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,.1); } footer b { display: block; color: #fff; font-size: 16px; margin-bottom: 12px; } footer li { margin-bottom: 8px; } footer .marca-p { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 22px; font-size: 13px; }
+.zap { position: fixed; right: 20px; bottom: 20px; z-index: 30; width: 60px; height: 60px; border-radius: 50%; background: #25d366; color: #fff; display: grid; place-items: center; box-shadow: 0 14px 30px -10px rgba(37,211,102,.7); } .zap .ic { width: 30px; height: 30px; }
+/* páginas internas */
+.int { background: var(--claro); padding: 72px 0; } .int .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; } .int.simples .wrap { display: block; } .int h1 { margin-bottom: 18px; font-size: clamp(38px, 5vw, 66px); }
+.trilha { font-size: 14px; color: var(--mut); margin-bottom: 18px; } .trilha a { color: var(--marca-2); font-weight: 500; }
+.int .foto { aspect-ratio: 5/4; border-radius: 24px; background: center/cover no-repeat var(--marca-2); }
+.outros { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; } .outros a { border: 1px solid var(--linha); border-radius: 16px; padding: 22px; font-weight: 600; color: var(--tinta); display: flex; justify-content: space-between; gap: 12px; } .outros a span { color: var(--marca-2); }
+@media (max-width: 880px) {
+  .topo nav { display: none; } .topo .btn { margin-left: auto; } section { padding: 68px 0; }
+  .hero .wrap, .sobre-b .wrap, .duas, .contato-g, .int .wrap, .cab { grid-template-columns: 1fr; gap: 28px; } .cab .lead, .media { justify-self: start; }
+  .sv, .sv.g, .sv.m, .sv.l { grid-column: span 6; } .flut.a { left: 10px; } .flut.b { right: 10px; } .galeria { grid-template-columns: 1fr 1fr; } .galeria img:first-child { grid-column: span 2; grid-row: auto; height: 300px; } footer .col { grid-template-columns: 1fr; }
+}
+</style></head>
+<body>
+<header class="topo"><div class="wrap">
+  <a class="marca" href="index.html"><span class="selo">B</span><span><b>Barbearia Belfort</b><small>Corte e barba em Manaus</small></span></a>
+  <nav><a href="index.html" class=on>Início</a><a href="sobre.html">Sobre</a><a href="avaliacoes.html">Avaliações</a><a href="contato.html">Contato</a></nav>
+  <a class="btn btn-marca" href="https://wa.me/5592991204747?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20Barbearia%20Belfort."><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" stroke="none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.4-.9-2.8-1.2-4.6-4.1-4.7-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg> WhatsApp</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div><span class="nota"><span class="estrelas" aria-label="5 estrelas">★★★★★</span> <b>4,6</b> no Google · 311 avaliações</span>
+    <h1>Corte de cabelo e barba <span>na Cidade Nova em Manaus</span></h1><p class="sub">Serviços de barbearia com opção de agendamento e estrutura acessível na Cidade Nova.</p>
+    <div class="acoes"><a class="btn btn-marca" href="https://wa.me/5592991204747?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20Barbearia%20Belfort."><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" stroke="none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.4-.9-2.8-1.2-4.6-4.1-4.7-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg> Chamar no WhatsApp</a><a class="btn btn-linha" href="#servicos">Ver serviços</a></div></div>
+  <div class="quadro"><div class="foto" style="background-image:url(img/hero.jpg)" role="img" aria-label="Barbearia Belfort"></div>
+    <div class="flut a"><b>4,6 ★</b>311 avaliações no Google</div>
+    <div class="flut b"><b>Cidade Nova</b>Seg a sáb 9h às 22h, Dom 11h às 21h</div></div>
+</div></section>
+<div class="numeros"><div class="wrap"><div><strong>4,6</strong><span>nota no Google</span></div><div><strong>311</strong><span>avaliações</span></div><div><strong>3</strong><span>serviços</span></div></div></div>
+<section id="servicos"><div class="wrap"><div class="cab"><div><span class="kicker">Serviços</span><h2>O que a gente faz</h2></div><p class="lead">Cada serviço tem uma página própria, com o que quem pesquisa quer saber antes de chamar.</p></div>
+  <div class="bento"><a class="sv g" href="servico-corte-de-cabelo.html"><div class="bola"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div><h3>Corte de Cabelo</h3><p>Cortes masculinos e femininos.</p><span class="ver">Ver página →</span></a><a class="sv " href="servico-servicos-de-barba.html"><div class="bola"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div><h3>Serviços de Barba</h3><p>Atendimento para cuidados com a barba.</p><span class="ver">Ver página →</span></a><a class="sv l" href="servico-atendimento-agendado.html"><div class="bola"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><h3>Atendimento Agendado</h3><p>Agendamento ou por ordem de chegada.</p><span class="ver">Ver página →</span></a></div></div></section>
+<section class="sobre-b"><div class="wrap">
+  <div><span class="kicker">Sobre</span><h2>Barbearia com espaço acessível em Manaus</h2><p class="lead" style="margin-top:18px">A Barbearia Belfort está localizada no bairro Cidade Nova, em Manaus. O local oferece serviços de corte de cabelo e barba, conta com mesa de sinuca, cafezinho e água para os clientes, além de estrutura acessível para pessoas em cadeira de rodas.</p>
+  <ul class="destaques"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg> Mesa de sinuca e cafezinho</li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg> Acessibilidade para cadeirantes</li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg> Atendimento agendado ou presencial</li></ul>
+  <div class="acoes"><a class="btn btn-linha" href="sobre.html">Saber mais</a></div></div>
+  <div class="citacao"><p>"Oferecem um ambiente moderno e acolhedor, profissionais experientes, cortes de cabelo precisos, serviços de barba impecáveis e atendimento personalizado. Uma experiência única para homens e mulheres que valorizam a…"</p><small>Samia R., avaliação no Google</small></div>
+</div></section>
+
+<section><div class="wrap"><div class="cab"><div><span class="kicker">Avaliações</span><h2>Quem já é cliente</h2></div><div class="media"><strong>4,6</strong><div><span class="estrelas" aria-label="5 estrelas">★★★★★</span><small>311 avaliações no Google</small></div></div></div>
+  <div class="aval-grade"><div class="aval"><span class="estrelas" aria-label="5 estrelas">★★★★★</span><p>"Atendimento rápido eficiente e humano. Foi muito bem tratado atendimento e serviço de primeira. Tem mesa de sinuca, cafezinho e água para os clientes. Você pode chegar a qualquer hora (mas vai esperar um pouco) ou…"</p><div class="autor"><span class="av">W</span><div><b>Walter G.</b><small>5 meses atrás</small></div></div></div><div class="aval"><span class="estrelas" aria-label="5 estrelas">★★★★★</span><p>"Oferecem um ambiente moderno e acolhedor, profissionais experientes, cortes de cabelo precisos, serviços de barba impecáveis e atendimento personalizado. Uma experiência única para homens e mulheres que valorizam a…"</p><div class="autor"><span class="av">S</span><div><b>Samia R.</b><small>3 anos atrás</small></div></div></div></div><div class="acoes"><a class="btn btn-linha" href="avaliacoes.html">Ver todas as avaliações</a></div></div></section>
+<section style="background:var(--claro)"><div class="wrap"><span class="kicker">Como funciona</span><h2 style="margin-bottom:54px">Como agendar</h2>
+  <div class="linha-passos"><div class="passo"><h3>Chame no WhatsApp</h3><p>Entre em contato para agendar seu horário.</p></div><div class="passo"><h3>Escolha o serviço</h3><p>Defina se deseja corte de cabelo ou barba.</p></div><div class="passo"><h3>Compareça ao local</h3><p>Aproveite a estrutura na Cidade Nova.</p></div></div></div></section>
+<section><div class="wrap duas"><div><span class="kicker">Dúvidas</span><h2>O que mais perguntam</h2></div><div class="duvidas"><details open><summary>Onde fica a Barbearia Belfort?</summary><p>Barbearia Belfort - Av. Noel Nutels, 1762 - Cidade Nova · Manaus - AM · 69095-000 - Cidade Nova</p></details><details open><summary>Qual o horário de atendimento?</summary><p>Segunda a sábado das 09:00 às 22:00, domingo das 11:00 às 21:00</p></details><details open><summary>Como faço pra falar com vocês?</summary><p>É só chamar no WhatsApp (92) 99120-4747.</p></details></div></div></section>
+<section style="padding-top:0"><div class="wrap"><span class="kicker">Contato</span><h2 style="margin-bottom:36px">Onde estamos</h2><div class="contato-g">
+      <div class="info"><div><h4><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Endereço</h4><p>Barbearia Belfort - Av. Noel Nutels, 1762 - Cidade Nova · Manaus - AM · 69095-000 - Cidade Nova</p></div>
+        <div><h4><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Horário</h4><ul class="horas"><li><span>Segunda</span><b>09:00 às 22:00</b></li><li><span>Terça</span><b>09:00 às 22:00</b></li><li><span>Quarta</span><b>09:00 às 22:00</b></li><li><span>Quinta</span><b>09:00 às 22:00</b></li><li><span>Sexta</span><b>09:00 às 22:00</b></li><li><span>Sábado</span><b>09:00 às 22:00</b></li><li><span>Domingo</span><b>11:00 às 21:00</b></li></ul></div>
+        <div><h4><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" stroke="none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.4-.9-2.8-1.2-4.6-4.1-4.7-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg> Contato</h4><a class="forte" href="https://wa.me/5592991204747?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20Barbearia%20Belfort.">(92) 99120-4747</a></div></div>
+      <div class="mapa"><div><div class="pino"><i></i></div><p>Barbearia Belfort - Av. Noel Nutels, 1762 - Cidade Nova · Manaus - AM · 69095-000 - Cidade Nova</p><a class="btn btn-claro" href="https://www.google.com/maps/dir/?api=1&amp;destination=Barbearia%20Belfort%20-%20Av.%20Noel%20Nutels%2C%201762%20-%20Cidade%20Nova%2C%20Manaus%20-%20AM%2C%2069095-000%20-%20Cidade%20Nova%2C%20Manaus%20-%20AM%2C%2069095-120" target="_blank" rel="noopener">Traçar rota no Google Maps</a></div></div>
+    </div></div></section>
+
+<section class="final"><div class="wrap"><div class="faixa">
+  <div><h2>Fale com a Barbearia Belfort</h2><p>Atendimento pelo WhatsApp.</p></div>
+  <a class="btn btn-claro" href="https://wa.me/5592991204747?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20Barbearia%20Belfort."><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" stroke="none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.4-.9-2.8-1.2-4.6-4.1-4.7-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg> Chamar no WhatsApp</a>
+</div></div></section>
+<footer><div class="wrap"><div class="col">
+  <div><b>Barbearia Belfort</b><p>Barbearia na Cidade Nova em Manaus. Oferece corte de cabelo, barba, atendimento agendado e estrutura com acessibilidade.</p></div>
+  <div><b>Páginas</b><ul><li><a href="index.html">Início</a></li><li><a href="servico-corte-de-cabelo.html">Corte de Cabelo</a></li><li><a href="servico-servicos-de-barba.html">Serviços de Barba</a></li><li><a href="servico-atendimento-agendado.html">Atendimento Agendado</a></li><li><a href="sobre.html">Sobre</a></li><li><a href="avaliacoes.html">Avaliações</a></li><li><a href="contato.html">Contato</a></li></ul></div>
+  <div><b>Contato</b><ul><li>Barbearia Belfort - Av. Noel Nutels, 1762 - Cidade Nova · Manaus - AM · 69095-000 - Cidade Nova</li><li><a href="https://wa.me/5592991204747?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20Barbearia%20Belfort.">(92) 99120-4747</a></li><li>Seg a sáb 9h às 22h, Dom 11h às 21h</li></ul></div>
+</div><div class="marca-p"><span>Barbearia Belfort · Manaus</span><span>Prévia preparada pela VEXO · vexo.tec.br · Não publicada</span></div></div></footer>
+<a class="zap" href="https://wa.me/5592991204747?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20Barbearia%20Belfort." aria-label="Chamar no WhatsApp"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" stroke="none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.4-.9-2.8-1.2-4.6-4.1-4.7-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg></a>
+</body></html>
